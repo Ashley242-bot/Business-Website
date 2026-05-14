@@ -1,0 +1,34 @@
+.page{
+    background-color: blueviolet;
+}
+.heading{
+    color: brown;
+}
+.header{
+    color: brown;
+    padding: 10px;
+    background-color: burlywood;
+
+    
+}
+.purpose{
+    color: blue;
+}
+.website{
+    color: chartreuse;
+}
+.service{
+    color: crimson;
+}
+.footer{
+    color: blue;
+}
+.about{
+    color: purple;
+}
+.kk{
+    text-align: center;
+}
+
+
+
